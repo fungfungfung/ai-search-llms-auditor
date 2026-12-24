@@ -1,0 +1,36 @@
+{
+  "title": "AI Search, llms.txt & MCP Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Website URLs",
+      "type": "array",
+      "description": "List of public website URLs to audit for AI search (GEO/AEO), llms.txt, AI-bot robots.txt access, and MCP discovery.",
+      "editor": "stringList",
+      "default": ["https://anthropic.com", "https://stripe.com"],
+      "prefill": ["https://anthropic.com", "https://stripe.com"]
+    },
+    "checkLlmsFull": {
+      "title": "Check /llms-full.txt",
+      "type": "boolean",
+      "description": "Probe /llms-full.txt in addition to /llms.txt.",
+      "default": true
+    },
+    "checkMcpDiscovery": {
+      "title": "Check MCP & Agent Discovery",
+      "type": "boolean",
+      "description": "Probe /.well-known/mcp.json, /.well-known/ai-plugin.json, and /mcp metadata.",
+      "default": true
+    },
+    "timeoutSeconds": {
+      "title": "HTTP Timeout (seconds)",
+      "type": "integer",
+      "description": "Per-request timeout in seconds.",
+      "minimum": 3,
+      "maximum": 25,
+      "default": 10
+    }
+  },
+  "required": ["urls"]
+}

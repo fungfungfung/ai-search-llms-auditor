@@ -1,0 +1,27 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "AI Search Readiness Overview",
+      "transformation": {
+        "fields": ["url", "score", "grade", "llmsTxtStatus", "aiBotsAllowed", "aiBotsBlocked", "jsonLdCount", "wordCount", "mcpReady", "issuesCount"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "URL", "format": "link" },
+          "score": { "label": "Score (0-100)", "format": "number" },
+          "grade": { "label": "Grade", "format": "text" },
+          "llmsTxtStatus": { "label": "/llms.txt", "format": "text" },
+          "aiBotsAllowed": { "label": "Bots Allowed", "format": "number" },
+          "aiBotsBlocked": { "label": "Bots Blocked", "format": "number" },
+          "jsonLdCount": { "label": "JSON-LD", "format": "number" },
+          "wordCount": { "label": "Words", "format": "number" },
+          "mcpReady": { "label": "MCP Ready", "format": "boolean" },
+          "issuesCount": { "label": "Issues", "format": "number" }
+        }
+      }
+    }
+  }
+}

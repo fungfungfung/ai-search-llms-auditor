@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-search-llms-auditor",
+  "title": "AI Search, llms.txt, AI-Bot & MCP Readiness Auditor (GEO/AEO)",
+  "description": "Fast, low-token technical pre-screener for AI search & agent readiness (GEO/AEO). Audits /llms.txt, /llms-full.txt (catching SPA HTML fallback traps), GPTBot/ClaudeBot/PerplexityBot robots.txt rules, JSON-LD structured data, static crawler readability, and /.well-known/mcp.json discovery. MCP-ready.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

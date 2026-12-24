@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI Search, llms.txt & MCP Audit Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Audited Websites Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
