@@ -1,5 +1,7 @@
 # AI Search, llms.txt & MCP Readiness Auditor (GEO / AEO)
 
+> **Quick Start ($0 to try):** Apify Free accounts include **$5/month free credit** (~500 free site audits at $0.01/site). Click **Start** with the prefilled demo URLs (`anthropic.com` & `stripe.com`) for instant GEO/AEO scores, or try the free browser auditor at https://eu-compliance-suite-api-w9d7.vercel.app/llms-audit.
+
 **Fast, ultra-low-token technical auditor built for SEO/GEO agencies, SaaS teams, and AI Agents.**
 
 Check whether ChatGPT (`GPTBot`, `OAI-SearchBot`), Claude (`ClaudeBot`, `anthropic-ai`), Perplexity (`PerplexityBot`), and MCP agents can actually discover, read, and cite your website.
